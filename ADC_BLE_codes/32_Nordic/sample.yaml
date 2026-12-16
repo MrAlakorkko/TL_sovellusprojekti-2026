@@ -1,5 +1,5 @@
 sample:
-  name: Bluetooth Low Energy Fundamentals Course - Lesson 2 Exercise 2 Solution
+  name: Bluetooth Low Energy Fundamentals Course - Lesson 4 Exercise 2 Solution
   
 common: 
     sysbuild: true
@@ -27,7 +27,7 @@ common:
       - nrf54lc10dk/nrf54lc10a/cpuapp
     
 tests:
-  bt_fund.l2.e2_sol:
+  bt_fund.l4.e2_sol:
     harness: console
     harness_config:
       type: one_line
